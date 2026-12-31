@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .outline { fill: #fff; }
+    }
+  </style>
+  <path class="outline" fill="#141014" d="M3 2h3v1h1v1h2V3h1V2h3v1h1v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H7v-1H6v-1H5v-1H4v-1H3V9H2V8H1V4h1V3h1Z"/>
+  <path fill="#ff253e" d="M3 3h3v1h1v1h2V4h1V3h3v1h1v4h-1v1h-1v1h-1v1h-1v1H9v1H7v-1H6v-1H5v-1H4v-1H3V8H2V4h1Z"/>
+  <path fill="#b0002b" d="M13 5h1v3h-1v1h-1v1h-1v1h-1v1H9v1H7v-1h1v-1h1v-1h1V9h1V8h1V7h1Z"/>
+  <path fill="#fff" d="M3 4h2v1H4v1H3Z"/>
+</svg>
