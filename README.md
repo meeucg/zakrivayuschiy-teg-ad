@@ -10,4 +10,6 @@
 
 ## Устройство страницы
 
-Семантическая разметка HTML, адаптивная сетка, локальные шрифты Inter и Press Start 2P, SVG, CSS-фильтры и анимации. При включённой настройке уменьшения движения анимации отключаются. Исходная заготовка и тесты взяты из [шаблона Практикума](https://github.com/yandex-praktikum/zakrivayuschiy-teg-f).
+Семантическая разметка HTML, адаптивная сетка, локальные шрифты Inter и Press Start 2P, SVG, CSS-фильтры и анимации. При включённой настройке уменьшения движения анимации отключаются. Исходная заготовка и тесты взяты из [шаблона Практикума](https://github.com/yandex-praktikum/zakrivayuschiy-teg-ad).
+
+В [GitHub Actions](https://github.com/meeucg/zakrivayuschiy-teg-ad/actions) можно проверить результаты тестов и сборку сайта для GitHub Pages.
