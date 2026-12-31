@@ -99,14 +99,37 @@
   image-rendering: pixelated;
 }
 
-.card__image_camp { filter: contrast(1.05); }
-.card__image_start { filter: grayscale(0.65); }
-.card__image_rain { filter: saturate(1.45); }
-.card__image_road { filter: hue-rotate(-12deg); }
-.card__image_train { filter: sepia(0.32); }
-.card__image_beacon { filter: brightness(1.12); }
-.card__image_night { filter: contrast(1.1) saturate(0.83); }
-.card__image_flight { filter: saturate(1.14) brightness(1.04); }
+.card__image_camp {
+  filter: contrast(1.05);
+}
+
+.card__image_start {
+  filter: grayscale(0.65);
+}
+
+.card__image_rain {
+  filter: saturate(1.45);
+}
+
+.card__image_road {
+  filter: hue-rotate(-12deg);
+}
+
+.card__image_train {
+  filter: sepia(0.32);
+}
+
+.card__image_beacon {
+  filter: brightness(1.12);
+}
+
+.card__image_night {
+  filter: contrast(1.1) saturate(0.83);
+}
+
+.card__image_flight {
+  filter: saturate(1.14) brightness(1.04);
+}
 
 .card__body {
   display: grid;
